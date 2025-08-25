@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triangle Calculator - Angle Display</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Input page -->
+    <div id="input-page">
+        <div class="container">
+            <h1>Triangle Calculator</h1>
+            <h2>Enter three points to create a triangle</h2>
+            
+            <div class="input-form">
+                <div class="point-input">
+                    <h3>Point 1</h3>
+                    <label>
+                        X: <input type="number" id="x1" value="87" step="any">
+                    </label>
+                    <label>
+                        Y: <input type="number" id="y1" value="123" step="any">
+                    </label>
+                </div>
+                
+                <div class="point-input">
+                    <h3>Point 2</h3>
+                    <label>
+                        X: <input type="number" id="x2" value="675" step="any">
+                    </label>
+                    <label>
+                        Y: <input type="number" id="y2" value="112" step="any">
+                    </label>
+                </div>
+                
+                <div class="point-input">
+                    <h3>Point 3</h3>
+                    <label>
+                        X: <input type="number" id="x3" value="478" step="any">
+                    </label>
+                    <label>
+                        Y: <input type="number" id="y3" value="576" step="any">
+                    </label>
+                </div>
+                
+                <button id="showTriangleBtn" class="primary-btn">Show Triangle</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Display page -->
+    <div id="display-page" style="display: none;">
+        <div class="container">
+            <h1>Triangle and Its Angles</h1>
+            <div class="canvas-container">
+                <canvas id="triangleCanvas" width="800" height="800"></canvas>
+            </div>
+            <div class="controls">
+                <button id="backBtn" class="secondary-btn">Back to Edit</button>
+            </div>
+            <div class="angles-info">
+                <h3>Triangle Angles:</h3>
+                <div id="anglesDisplay"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
